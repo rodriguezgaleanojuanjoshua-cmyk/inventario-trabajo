@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="invenrario11.css">
+  <title>Inventario Interactivo</title>
+</head>
+
+<body>
+  <h1>Sistema de Inventario</h1>
+  <section class="card">
+    <h3>PRODUCTOS</h3>
+
+    <img id="imgProducto" src="" alt="Producto" class="img-producto">
+
+    <section class="form-grid">
+      <label for="nombre">Nombre:</label>
+      <select name="nombre" id="nombre">
+        <option value="opcion">---SELECCIONE UNA OPCION---</option>
+        <option value="ipad">ipad</option>
+        <option value="iphone11">iphone 11</option>
+        <option value="iphone12">iphone 12</option>
+        <option value="iphone13">iphone 13</option>
+        <option value="iphone14">iphone 14</option>
+        <option value="iphone15">iphone 15</option>
+        <option value="iphone17">iphone 17</option>
+        <option value="iphonex">iphone x</option>
+        <option value="airpds">airpds</option>
+        <option value="nintendoswitch2">nintendoswitch 2</option>
+        <option value="playstation4">playstation 4</option>
+        <option value="playstation5">playstation 5</option>
+        <option value="xbox360">xbox 360</option>
+        <option value="xboxseries">xboxserie s</option>
+        <option value="xboxseriex">xboxserie x</option>
+        <option value="xboxx">xbox x</option>
+        <option value="samsungs24">samsung s24</option>
+        <option value="samsungs25">samsung s25</option>
+        <option value="samsungs26">samsung s26</option>
+        <option value="playstation3">playstation 3</option>
+        <option value="playstation2">playstation 2</option>      </select>
+      <section></section>
+      <label for="cantidad">Cantidad:</label>
+      <input type="number" id="cantidad" />
+      <button id="btnAgregar" class="btn-form">Agregar</button>
+      <label for="precio">Precio unitario:</label>
+      <input type="number" id="precio" />
+      <section></section>
+    </section>
+  </section>
+
+  <section class="card">
+    <h3>Inventario</h3>
+
+    <table id="tabla">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio</th>
+          <th>Total</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <section class="total" id="totalGeneral">Total general: $0</section>
+  </section>
+
+  <script src="inventario11.js" defer></script>
+</body>
+</html>
